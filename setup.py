@@ -28,5 +28,5 @@ setup(name='TaarifaAPI',
                         'Eve==1.1.2',
                         'Eve-Swagger==0.1.1',
                         'Flask-Compress==1.3.0',
-                        'Flask==2.2.5',
+                        'Flask==3.1.3',
                         'Werkzeug==3.1.9'])
