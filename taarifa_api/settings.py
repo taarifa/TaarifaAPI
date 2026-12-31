@@ -64,8 +64,10 @@ DOMAIN = {
 
 # Allow requesting up to 100 results per page
 PAGINATION_LIMIT = 100
-# FIXME: Temporarily allow CORS requests for development purposes
-X_DOMAINS = "*"
+# Restrict cross-origin access to explicitly configured domains.
+CORS_ORIGINS = environ.get('CORS_ORIGINS', '')
+X_DOMAINS = [origin.strip() for origin in CORS_ORIGINS.split(',')
+             if origin.strip()]
 # Enable Flask-Compress in debug mode
 COMPRESS_DEBUG = True
 # gzip compression level
